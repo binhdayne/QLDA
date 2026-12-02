@@ -1,0 +1,86 @@
+{
+  "report_date": "2021-10-14",
+  "currency": "EC$",
+  "analysis_BAC": 63660,
+  "source_cost_baseline": 70026,
+  "status": "Analytical scenarios, not actual APUA results",
+  "limitations": [
+    "Completed fractions and actual costs are hypothetical.",
+    "Analysis BAC 63660 is a scoped estimate total, not the official baseline 70026.",
+    "Contingency and MR are outside the earned-work calculation.",
+    "Not every WBS task has a separate source budget.",
+    "EAC=BAC/CPI assumes unchanged cost efficiency."
+  ],
+  "results": [
+    {
+      "case": "A",
+      "label": "Theo kế hoạch",
+      "PV": 55660.0,
+      "EV": 55660.0,
+      "AC": 55660,
+      "CV": 0.0,
+      "SV": 0.0,
+      "CPI": 1.0,
+      "SPI": 1.0,
+      "EAC": 63660.0,
+      "VAC": 0.0,
+      "contingency_after_estimate_overrun": 6366
+    },
+    {
+      "case": "B",
+      "label": "Cơ sở",
+      "PV": 55660.0,
+      "EV": 55460.0,
+      "AC": 56860,
+      "CV": -1400.0,
+      "SV": -200.0,
+      "CPI": 0.975378121702427,
+      "SPI": 0.996406755300036,
+      "EAC": 65266.99603317706,
+      "VAC": -1606.9960331770635,
+      "contingency_after_estimate_overrun": 4759.0039668229365
+    },
+    {
+      "case": "C",
+      "label": "Chậm hơn",
+      "PV": 55660.0,
+      "EV": 55260.0,
+      "AC": 56860,
+      "CV": -1600.0,
+      "SV": -400.0,
+      "CPI": 0.9718607105170595,
+      "SPI": 0.9928135106000718,
+      "EAC": 65503.21389793702,
+      "VAC": -1843.213897937021,
+      "contingency_after_estimate_overrun": 4522.786102062979
+    },
+    {
+      "case": "D",
+      "label": "Đúng khối lượng, vượt chi",
+      "PV": 55660.0,
+      "EV": 55660.0,
+      "AC": 57460,
+      "CV": -1800.0,
+      "SV": 0.0,
+      "CPI": 0.968673860076575,
+      "SPI": 1.0,
+      "EAC": 65718.71361839742,
+      "VAC": -2058.7136183974217,
+      "contingency_after_estimate_overrun": 4307.286381602578
+    },
+    {
+      "case": "E",
+      "label": "Tốt hơn kế hoạch",
+      "PV": 55660.0,
+      "EV": 55860.0,
+      "AC": 55660,
+      "CV": 200.0,
+      "SV": 200.0,
+      "CPI": 1.003593244699964,
+      "SPI": 1.003593244699964,
+      "EAC": 63432.073039742216,
+      "VAC": 227.92696025778423,
+      "contingency_after_estimate_overrun": 6366
+    }
+  ]
+}

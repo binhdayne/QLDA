@@ -1,0 +1,118 @@
+{
+  "report_date": "2021-10-14",
+  "currency": "EC$",
+  "source": "Edwards (2021), Tables 6 and 9; original document in references/",
+  "status": "Analytical scenarios, not actual APUA results",
+  "analysis_BAC": 63660,
+  "source_cost_baseline": 70026,
+  "contingency": 6366,
+  "management_reserve": 14005.2,
+  "rules": {
+    "calendar": "Monday-Friday, no additional holidays",
+    "four_completed_items": "0/100 at planned completion and assumed acceptance",
+    "training_materials": "Linear planned progress over 10 working days, 2021-10-08 to 2021-10-21",
+    "close_contract": "Source has no schedule; assumed not yet due, not performed and no cost incurred at report date"
+  },
+  "items": [
+    {
+      "name": "Sign Contract",
+      "budget": 4000,
+      "planned_fraction": 1,
+      "completed_fraction_base": 1,
+      "actual_cost_base": 4000
+    },
+    {
+      "name": "Acquire Software",
+      "budget": 18960,
+      "planned_fraction": 1,
+      "completed_fraction_base": 1,
+      "actual_cost_base": 18960
+    },
+    {
+      "name": "Acquire Hardware",
+      "budget": 20000,
+      "planned_fraction": 1,
+      "completed_fraction_base": 1,
+      "actual_cost_base": 21000
+    },
+    {
+      "name": "Configure Software",
+      "budget": 11700,
+      "planned_fraction": 1,
+      "completed_fraction_base": 1,
+      "actual_cost_base": 12000
+    },
+    {
+      "name": "Develop training materials",
+      "budget": 2000,
+      "planned_fraction": 0.5,
+      "completed_fraction_base": 0.4,
+      "actual_cost_base": 900
+    },
+    {
+      "name": "Develop Governance Document",
+      "budget": 2000,
+      "planned_fraction": 0,
+      "completed_fraction_base": 0,
+      "actual_cost_base": 0
+    },
+    {
+      "name": "Develop User Manual",
+      "budget": 2000,
+      "planned_fraction": 0,
+      "completed_fraction_base": 0,
+      "actual_cost_base": 0
+    },
+    {
+      "name": "Close Contract",
+      "budget": 3000,
+      "planned_fraction": 0,
+      "completed_fraction_base": 0,
+      "actual_cost_base": 0
+    }
+  ],
+  "cases": [
+    {
+      "id": "A",
+      "label": "Theo kế hoạch",
+      "training_completed_fraction": 0.5,
+      "actual_four_items": 54660,
+      "actual_training": 1000
+    },
+    {
+      "id": "B",
+      "label": "Cơ sở",
+      "training_completed_fraction": 0.4,
+      "actual_four_items": 55960,
+      "actual_training": 900
+    },
+    {
+      "id": "C",
+      "label": "Chậm hơn",
+      "training_completed_fraction": 0.3,
+      "actual_four_items": 55960,
+      "actual_training": 900
+    },
+    {
+      "id": "D",
+      "label": "Đúng khối lượng, vượt chi",
+      "training_completed_fraction": 0.5,
+      "actual_four_items": 56460,
+      "actual_training": 1000
+    },
+    {
+      "id": "E",
+      "label": "Tốt hơn kế hoạch",
+      "training_completed_fraction": 0.6,
+      "actual_four_items": 54660,
+      "actual_training": 1000
+    }
+  ],
+  "limitations": [
+    "Completed fractions and actual costs are hypothetical.",
+    "Analysis BAC 63660 is a scoped estimate total, not the official baseline 70026.",
+    "Contingency and MR are outside the earned-work calculation.",
+    "Not every WBS task has a separate source budget.",
+    "EAC=BAC/CPI assumes unchanged cost efficiency."
+  ]
+}

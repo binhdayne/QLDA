@@ -1,0 +1,38 @@
+{
+  "method": "Beta-PERT lambda=4; full 62-task network; FS/SS/SNET; 8h weekdays; no extra holidays; no resource leveling",
+  "assumptions": "a/b hypothetical; m initially source duration; seven independent duration draws; other tasks fixed",
+  "seed": 20261130,
+  "runs": 10000,
+  "require_software_ready": 1,
+  "readiness_note": "Optional added condition 25FS -> 34 is confined to simulation; original MPP is unchanged.",
+  "baseline_leaf_matches": 62,
+  "baseline_finish": "2021-12-21T17:00:00",
+  "probability_on_time": 0.3376,
+  "late_samples": 6624,
+  "mean_delay_workdays": 0.40083509610354895,
+  "samples_same_finish_when_readiness_toggled": 10000,
+  "quantiles": {
+    "0.5": {
+      "workday": 142.3318660317388,
+      "datetime": "2021-12-22T10:39:17"
+    },
+    "0.8": {
+      "workday": 143.05679515758175,
+      "datetime": "2021-12-23T08:27:15"
+    },
+    "0.9": {
+      "workday": 143.4679992356029,
+      "datetime": "2021-12-23T11:44:38"
+    }
+  },
+  "correlations": {
+    "25": -0.009414712525357062,
+    "26": -0.012219373638530874,
+    "37": -0.0014069156690465852,
+    "40": 0.023673836153167222,
+    "50": 0.007706448729649192,
+    "71": 0.9332006503461853,
+    "80": 0.35145917090989354
+  },
+  "seconds": 16.95886089996202
+}

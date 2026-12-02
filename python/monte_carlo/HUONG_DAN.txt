@@ -1,0 +1,27 @@
+﻿APUA - MONTE CARLO VỚI 7 CÔNG VIỆC PERT
+
+Yêu cầu: Python 3.10 trở lên. Không cần cài thư viện bổ sung.
+Giải nén, mở terminal trong thư mục này và chạy:
+    python mo_phong_APUA.py
+
+Script đọc APUA_mo_hinh_7_cong_viec.json, chạy toàn mạng 62 task và xuất:
+- APUA_ket_qua_Python.csv: kết quả từng lần thử.
+- APUA_tom_tat_Python.json: tỷ lệ đúng hạn, P50/P80/P90 và tương quan.
+
+Tham số trong JSON: runs là số lần thử, seed là hạt giống ngẫu nhiên.
+Mỗi dòng risk là [ID, a, m, b], đơn vị ngày làm việc.
+a/b là giả định từ bảng PERT; m ban đầu lấy Duration nguồn.
+Phân phối Beta-PERT lambda=4. Chỉ 7 duration có bất định và giả định độc lập.
+Giữ FS, SS, SNET, calendar Thứ Hai-Thứ Sáu 08-12 và 13-17h; chưa xét quá tải hoặc ngày nghỉ thêm.
+
+Điều kiện bổ sung: require_software_ready=1 thêm 25FS trước task 34 chỉ trong mô phỏng.
+Đặt 0 để giữ nguyên liên kết nhập. Trong 10.000 mẫu hiện tại, bật/tắt không đổi ngày cuối.
+Baseline cả 62 task khớp XML của bản Project hiệu chỉnh; không sửa file MPP.
+
+Kết quả kịch bản mặc định, seed 20261130, 10.000 lần:
+- Tỷ lệ mẫu hoàn thành trước 21/12/2021 17:00: 33,76%.
+- P50: 22/12/2021 10:39. P80: 23/12/2021 08:27. P90: 23/12/2021 11:44.
+Đây là kết quả có điều kiện theo giả định, chưa phải dự báo thực tế đã xác nhận cho APUA.
+
+Đối chiếu: kết quả Python và Excel dùng cùng seed, cùng bộ tham số và lịch;
+10.000 mẫu Excel đã được kiểm tra độc lập bằng bộ lập lịch đầy đủ 62 task.
